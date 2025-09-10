@@ -1,0 +1,3 @@
+[submodule "Weather_React"]
+	path = Weather_React
+	url = https://github.com/anmolvats001/Weather_React.git
