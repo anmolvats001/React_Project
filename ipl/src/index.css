@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@flaticon/flaticon-uicons/css/all/all";
+body{
+    background-color:#171717;
+}
+::-webkit-scrollbar{
+    display: none;
+}
